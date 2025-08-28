@@ -1,13 +1,17 @@
-# 🏋️ ACEest Fitness
+#  ACEest Fitness
 
 A simple **Flask-based fitness tracker API** which demonstrates the below functions:
+This is a simple Flask-powered fitness tracker API showcasing:
 
-- ✅ Flask application development  
-- ✅ Unit testing with **Pytest**  
-- ✅ Containerization with **Docker**  
-- ✅ CI/CD automation with **GitHub Actions**  
-- ✅ Git/GitHub best practices (repo, commits, workflows, docs)  
+✅ Building APIs using Flask
 
+✅ Writing unit tests with Pytest
+
+✅ Packaging the app with Docker
+
+✅ Automating builds/tests using GitHub Actions
+
+✅ Practicing Git/GitHub workflows (commits, branches, CI/CD, docs)
 ---
 
 ## 📂 Project Structure
