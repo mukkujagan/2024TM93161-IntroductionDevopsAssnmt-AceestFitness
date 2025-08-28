@@ -1,0 +1,32 @@
+name: Build Docker and Run Pytest
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  test-in-docker:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v2
+
+      - name: Build Docker image
+        run: |
+          docker build -t ace_fitness .
+
+      - name: Run Pytest inside Docker (with HTML report)
+        run: |
+          docker run --rm -v ${{ github.workspace }}:/app ace_fitness \
+            pytest test_app.py --html=/app/pytest_report.html --self-contained-html
+
+      - name: Upload Pytest HTML Report
+        uses: actions/upload-artifact@v4
+        with:
+          name: pytest-report
+          path: pytest_report.html

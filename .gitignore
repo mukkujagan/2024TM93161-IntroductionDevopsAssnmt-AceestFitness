@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+__pycache__ 18-01-04-757/
+.pytest_cache/
+assets/
